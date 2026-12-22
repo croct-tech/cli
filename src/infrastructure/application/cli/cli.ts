@@ -1327,7 +1327,7 @@ export class Cli {
                         commandTimeout: 3 * 60 * 1000, // 3 minutes
                         sourceChecker: {
                             test: (url): boolean => url.protocol === 'file:'
-                                || `${url}`.startsWith('https://github.com/croct-tech'),
+                                || `${url}`.startsWith('https://github.com/croct-tech/'),
                         },
                     }),
                     validator: new ExecutePackageOptionsValidator(),
